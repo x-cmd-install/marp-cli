@@ -1,12 +1,23 @@
-- repo: nix_stable_25_11
+- repo: nix_stable_24_05
   srcname: marp-cli
   visiblename: marp-cli
-  version: 4.2.3
+  version: 3.2.0
   origversion: null
   status: outdated
   summary: About A CLI interface for Marp and Marpit based converters
   maintainers:
-    - fallback-mnt-nix@repology
+    - aceus02@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: marp-cli
+  visiblename: marp-cli
+  version: 3.4.0
+  origversion: null
+  status: outdated
+  summary: About A CLI interface for Marp and Marpit based converters
+  maintainers:
+    - aceus02@gmail.com
   licenses:
     - MIT
 - repo: nix_stable_25_05
@@ -20,6 +31,31 @@
     - aceus02@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: marp-cli
+  visiblename: marp-cli
+  version: 4.2.3
+  origversion: null
+  status: outdated
+  summary: About A CLI interface for Marp and Marpit based converters
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: chocolatey
+  binname: marp-cli
+  visiblename: marp-cli
+  version: 4.5.1
+  origversion: null
+  status: newest
+  summary: A CLI interface, for Marp (using @marp-team/marp-core) and any slide deck converter based on Marpit framework.
+- repo: homebrew
+  srcname: marp-cli
+  visiblename: marp-cli
+  version: 4.5.1
+  origversion: null
+  status: newest
+  summary: Easily convert Marp Markdown files into static HTML/CSS, PDF, PPT and images
 - repo: alt_p11
   srcname: marp-cli
   binnames:
@@ -74,48 +110,23 @@
     - agony4001@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: marp-cli
-  visiblename: marp-cli
-  version: 4.5.1
-  origversion: null
-  status: newest
-  summary: A CLI interface, for Marp (using @marp-team/marp-core) and any slide deck converter based on Marpit framework.
-- repo: homebrew
-  srcname: marp-cli
-  visiblename: marp-cli
-  version: 4.5.1
-  origversion: null
-  status: newest
-  summary: Easily convert Marp Markdown files into static HTML/CSS, PDF, PPT and images
-- repo: nix_stable_24_05
-  srcname: marp-cli
-  visiblename: marp-cli
-  version: 3.2.0
-  origversion: null
-  status: outdated
-  summary: About A CLI interface for Marp and Marpit based converters
-  maintainers:
-    - aceus02@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: marp-cli
-  visiblename: marp-cli
-  version: 3.4.0
-  origversion: null
-  status: outdated
-  summary: About A CLI interface for Marp and Marpit based converters
-  maintainers:
-    - aceus02@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: marp-cli
   visiblename: marp-cli
   version: 4.4.0
   origversion: null
   status: outdated
+  summary: About A CLI interface for Marp and Marpit based converters
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: marp-cli
+  visiblename: marp-cli
+  version: 4.5.1
+  origversion: null
+  status: newest
   summary: About A CLI interface for Marp and Marpit based converters
   maintainers:
     - fallback-mnt-nix@repology
