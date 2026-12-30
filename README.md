@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,985 · **Forks**: 207 · **Open issues**: 264 · **Contributors**: 25
+- **Stars**: 3,987 · **Forks**: 208 · **Open issues**: 264 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last180d | 2026-07-02 | 3 | 11 | 2 | 3 | 1 | 34 |
-| 360d | 2026-01-03 | 6 | 21 | 2 | 14 | 2 | 89 |
-| last720d | 2025-01-08 | 13 | 54 | 3 | 45 | 6 | 299 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last180d | 2026-07-03 | 3 | 11 | 2 | 3 | 1 | 34 |
+| 360d | 2026-01-04 | 6 | 21 | 2 | 14 | 2 | 89 |
+| last720d | 2025-01-09 | 13 | 54 | 3 | 45 | 6 | 299 |
 
 ## Release assets
 
@@ -73,15 +73,6 @@ Lowest-scoring checks:
 | [marp-cli-v4.5.1-mac.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-mac.tar.gz) | 44.6 MiB | `native/unknown` |
 | [marp-cli-v4.5.1-win.zip](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-win.zip) | 44.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/marp-cli). **11** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.5.1` | ✅ latest |
-| Nix unstable | `4.5.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for marp-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `marp-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +82,4 @@ Install metadata for marp-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:19:28Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:43:47Z._
