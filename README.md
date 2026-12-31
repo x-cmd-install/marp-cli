@@ -14,15 +14,15 @@ x install marp-cli
 
 ## Code insight
 
-Total: **38,161** lines of code across **199** files in the top 5 languages.
+Total: **36,174** lines of code across **199** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 19,787 | 0 | 0 | 6 |
-| TypeScript | 15,159 | 501 | 3,425 | 117 |
-| Sass | 2,191 | 30 | 333 | 39 |
-| JavaScript | 679 | 14 | 89 | 36 |
-| Tsx | 204 | 12 | 47 | 1 |
+| Json | 17,337 | 0 | 0 | 6 |
+| TypeScript | 15,591 | 531 | 3,498 | 117 |
+| Sass | 2,189 | 31 | 333 | 39 |
+| JavaScript | 710 | 19 | 94 | 36 |
+| Tsx | 206 | 11 | 47 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -41,37 +41,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.5.1` (2026-09-06)
-- **Last commit**: 2026-09-08
+- **Latest**: `v4.5.2` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,987 · **Forks**: 208 · **Open issues**: 264 · **Contributors**: 25
+- **Stars**: 3,987 · **Forks**: 208 · **Open issues**: 264 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 131 · **Merged PRs**: 432 · **Open PRs**: 3 · **Closed issues**: 246 · **Open issues**: 18 · **Commits**: 2535
+- **Releases**: 132 · **Merged PRs**: 437 · **Open PRs**: 1 · **Closed issues**: 247 · **Open issues**: 17 · **Commits**: 2543
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last180d | 2026-07-03 | 3 | 11 | 2 | 3 | 1 | 34 |
-| 360d | 2026-01-04 | 6 | 21 | 2 | 14 | 2 | 89 |
-| last720d | 2025-01-09 | 13 | 54 | 3 | 45 | 6 | 299 |
+| 30d | 2026-12-01 | 1 | 3 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-01 | 1 | 4 | 0 | 0 | 0 | 7 |
+| 90d | 2026-10-02 | 1 | 5 | 0 | 1 | 0 | 7 |
+| last180d | 2026-07-04 | 4 | 14 | 0 | 3 | 1 | 41 |
+| 360d | 2026-01-05 | 7 | 26 | 0 | 14 | 2 | 96 |
+| last720d | 2025-01-10 | 14 | 59 | 1 | 46 | 5 | 307 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [marp-cli-v4.5.1-linux-arm64.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-linux-arm64.tar.gz) | 46.4 MiB | `native/linux/arm64` |
-| [marp-cli-v4.5.1-linux.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-linux.tar.gz) | 46.8 MiB | `native/unknown` |
-| [marp-cli-v4.5.1-mac.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-mac.tar.gz) | 44.6 MiB | `native/unknown` |
-| [marp-cli-v4.5.1-win.zip](https://github.com/marp-team/marp-cli/releases/download/v4.5.1/marp-cli-v4.5.1-win.zip) | 44.9 MiB | `other` |
+| [marp-cli-v4.5.2-linux-arm64.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.2/marp-cli-v4.5.2-linux-arm64.tar.gz) | 47.8 MiB | `native/linux/arm64` |
+| [marp-cli-v4.5.2-linux.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.2/marp-cli-v4.5.2-linux.tar.gz) | 48.3 MiB | `native/unknown` |
+| [marp-cli-v4.5.2-mac.tar.gz](https://github.com/marp-team/marp-cli/releases/download/v4.5.2/marp-cli-v4.5.2-mac.tar.gz) | 45.0 MiB | `native/unknown` |
+| [marp-cli-v4.5.2-win.zip](https://github.com/marp-team/marp-cli/releases/download/v4.5.2/marp-cli-v4.5.2-win.zip) | 44.8 MiB | `other` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for marp-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:43:47Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:40:41Z._
