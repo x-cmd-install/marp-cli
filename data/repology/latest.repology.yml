@@ -1,3 +1,41 @@
+- repo: vaur
+  srcname: marp-cli
+  binname: marp-cli
+  visiblename: marp-cli
+  version: 4.5.1
+  origversion: 4.5.1-1
+  status: outdated
+  summary: A CLI interface for Marp and Marpit based converters
+  maintainers:
+    - carlosal1015@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: marp-cli-bin
+  binname: marp-cli-bin
+  visiblename: marp-cli-bin
+  version: 4.5.2
+  origversion: 4.5.2-1
+  status: newest
+  summary: A CLI interface for Marp and Marpit based converters
+  maintainers:
+    - agony4001@aur
+  licenses:
+    - MIT
+- repo: solus
+  srcname: marp-cli
+  binname: marp-cli-dbginfo
+  visiblename: marp-cli-dbginfo
+  version: 3.4.0
+  origversion: null
+  status: legacy
+  summary: Debug symbols for marp-cli
+  maintainers:
+    - silke@slxh.eu
+  licenses:
+    - MIT
+  categories:
+    - debug
 - repo: alt_p11
   srcname: marp-cli
   binnames:
@@ -5,7 +43,7 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: 4.5.1-alt1
-  status: newest
+  status: outdated
   summary: Markdown presentation writer and converter
   maintainers:
     - karonus@altlinux.org
@@ -20,7 +58,7 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: 4.5.1-alt1
-  status: newest
+  status: outdated
   summary: Markdown presentation writer and converter
   maintainers:
     - karonus@altlinux.org
@@ -32,8 +70,8 @@
   srcname: marp-cli
   binname: marp-cli
   visiblename: marp-cli
-  version: 4.5.1
-  origversion: 4.5.1-1
+  version: 4.5.2
+  origversion: 4.5.2-1
   status: newest
   summary: A CLI interface for Marp and Marpit based converters
   maintainers:
@@ -44,8 +82,8 @@
   srcname: marp-cli-bin
   binname: marp-cli-bin
   visiblename: marp-cli-bin
-  version: 4.5.1
-  origversion: 4.5.1-2
+  version: 4.5.2
+  origversion: 4.5.2-1
   status: newest
   summary: A CLI interface for Marp and Marpit based converters
   maintainers:
@@ -57,14 +95,14 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: null
-  status: newest
+  status: outdated
   summary: A CLI interface, for Marp (using @marp-team/marp-core) and any slide deck converter based on Marpit framework.
 - repo: homebrew
   srcname: marp-cli
   visiblename: marp-cli
   version: 4.5.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Easily convert Marp Markdown files into static HTML/CSS, PDF, PPT and images
 - repo: nix_stable_24_05
   srcname: marp-cli
@@ -126,7 +164,7 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: null
-  status: newest
+  status: outdated
   summary: About A CLI interface for Marp and Marpit based converters
   maintainers:
     - fallback-mnt-nix@repology
@@ -137,7 +175,7 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: null
-  status: newest
+  status: outdated
   summary: About A CLI interface for Marp and Marpit based converters
   maintainers:
     - fallback-mnt-nix@repology
@@ -149,7 +187,7 @@
   visiblename: marp-cli
   version: 4.5.1
   origversion: null
-  status: newest
+  status: outdated
   summary: A CLI interface for Marp and Marpit based converters
   maintainers:
     - silke@slxh.eu
@@ -157,41 +195,3 @@
     - MIT
   categories:
     - office
-- repo: solus
-  srcname: marp-cli
-  binname: marp-cli-dbginfo
-  visiblename: marp-cli-dbginfo
-  version: 3.4.0
-  origversion: null
-  status: legacy
-  summary: Debug symbols for marp-cli
-  maintainers:
-    - silke@slxh.eu
-  licenses:
-    - MIT
-  categories:
-    - debug
-- repo: vaur
-  srcname: marp-cli
-  binname: marp-cli
-  visiblename: marp-cli
-  version: 4.5.1
-  origversion: 4.5.1-1
-  status: newest
-  summary: A CLI interface for Marp and Marpit based converters
-  maintainers:
-    - carlosal1015@aur
-  licenses:
-    - MIT
-- repo: vaur
-  srcname: marp-cli-bin
-  binname: marp-cli-bin
-  visiblename: marp-cli-bin
-  version: 4.5.1
-  origversion: 4.5.1-2
-  status: newest
-  summary: A CLI interface for Marp and Marpit based converters
-  maintainers:
-    - agony4001@aur
-  licenses:
-    - MIT
